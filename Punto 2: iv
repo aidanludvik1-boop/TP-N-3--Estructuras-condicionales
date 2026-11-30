@@ -1,0 +1,22 @@
+#include <iostream>
+using namespace std;
+int main() {
+    float nota1, nota2, nota3, promedio;
+
+    cout << "Ingrese tres notas: ";
+    cin >> nota1 >> nota2 >> nota3;
+
+    promedio = (nota1 + nota2 + nota3) / 3;
+
+    cout << "Promedio: " << promedio << endl;
+
+    if (promedio >= 7) {
+        cout << "TEA";
+    } else if (promedio >= 4) {
+        cout << "TEP";
+    } else {
+        cout << "TED";
+    }
+
+    return 0;
+}
