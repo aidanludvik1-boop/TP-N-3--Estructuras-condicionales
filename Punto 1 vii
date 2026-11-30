@@ -20,5 +20,5 @@ int main() {
         cout << "Ambos numeros son iguales";
     }
 
-    return 0;
+   return 0;
 }
