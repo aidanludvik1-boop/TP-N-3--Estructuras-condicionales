@@ -1,0 +1,30 @@
+#include <iostream>
+using namespace std;
+int main() {
+    int A, B, C;
+
+    cout << "Ingrese tres numeros: ";
+    cin >> A >> B >> C;
+
+    if (A == B || A == C || B == C) {
+        cout << "Hay numeros iguales";
+    } else {
+        if (A > B && A > C) {
+            cout << "El mayor es: " << A << endl;
+        } else if (B > A && B > C) {
+            cout << "El mayor es: " << B << endl;
+        } else {
+            cout << "El mayor es: " << C << endl;
+        }
+
+        if (A < B && A < C) {
+            cout << "El menor es: " << A;
+        } else if (B < A && B < C) {
+            cout << "El menor es: " << B;
+        } else {
+            cout << "El menor es: " << C;
+        }
+    }
+
+    return 0;
+}
